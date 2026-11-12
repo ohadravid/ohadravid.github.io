@@ -1,0 +1,4 @@
+<h{{ .Level }} id="{{ .Anchor }}"{{ with .Attributes.class }} class="{{ . }}"{{ end }}>
+  {{- .Text -}}
+  {{- with index .Attributes "data-rating" }} <span class="heading-rating">{{ . }}</span>{{ end -}}
+</h{{ .Level }}>
