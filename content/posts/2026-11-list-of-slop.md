@@ -5,7 +5,7 @@ date: 2026-11-30T14:00:00+00:00
 tags: ["thoughts"]
 type: post
 showTableOfContents: true
-image: "/2026-11-list-of-slop/spongebob-garbage-ai.webp"
+image: "/2026-11-list-of-slop/spongebob-garbage-ai-preview.webp"
 weight: 1
 ---
 
@@ -55,8 +55,8 @@ So, without further ado, here’s my Big List of Slop. Starting with my favorite
   <img
     src="/2026-11-list-of-slop/spongebob-garbage-ai.webp"
     alt="Spongebob showing Patrick the mountain of garbage, but the mountain is made of Claude-s and ChatGPT-s"
-    width="738"
-    height="260"
+    width="2768"
+    height="975"
     style="width: 100%; height: auto;"
   >
 </figure>
