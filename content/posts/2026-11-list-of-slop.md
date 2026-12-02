@@ -67,6 +67,8 @@ _Note: while the code in this post is obviously inspired by LLMs, no LLMs were u
 
 {{< toc >}}
 
+_Discuss on [lobste.rs](https://lobste.rs/s/5kmyma/big_list_slop), where the comments have even [more](https://lobste.rs/c/cdj2ro) [slop](https://lobste.rs/c/usgmjb)!_
+
 <!-- layouts/_markup/render-heading.html uses the data-rating (display inline, filter out in toc) -->
 
 # 💥 MacGyver Class {data-rating="(🤖🤖⚪)"}
